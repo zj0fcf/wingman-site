@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Privacy policy · Wingman</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <!-- M9. Operator details from the Play developer account (same for every zelabs app). Keep in sync with
+     the in-app Privacy screen (src/i18n/*.json → privacy) and docs/store/data-safety.md. -->
+      <nav>
+        <a href="index.html">Wingman</a><a href="terms.html">Terms</a
+        ><a href="delete-account.html">Delete your data</a>
+      </nav>
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: 1 December 2026</p>
+
+      <div class="card">
+        <p>
+          <strong>In short:</strong> your matches, notes and past suggestions are stored only on
+          your phone. When you ask for help, the screenshots and details needed for that request go
+          through our server to the AI and back; our server keeps none of it and never logs it (the
+          one exception: a suggestion you choose to report, see below). You don't give us your name,
+          email or phone number.
+        </p>
+      </div>
+
+      <h2>1. Who we are</h2>
+      <p>
+        Wingman is run by zelabs (José Francisco Cansado Feio), Rua Dom Luís Cerqueira 233, 7920-072
+        Alvito, Portugal ("we"). We are the controller of the personal data described here. Contact:
+        <a href="mailto:wingman@zelabsdev.com">wingman@zelabsdev.com</a>.
+      </p>
+
+      <h2>2. What stays on your phone</h2>
+      <p>
+        Your matches (the name you give them, the platform, a short summary, interests, prompt
+        answers, topics to ask about and topics already talked about), your notes, your last 20
+        suggestion sets per match, your voice profile (your onboarding answers) and your app
+        settings are stored only in the app's database on your phone. There is no cloud copy. We
+        cannot see them.
+      </p>
+
+      <h2>3. What is sent, when, and why</h2>
+      <ul>
+        <li>
+          <strong>When you add a profile or ask for suggestions:</strong> the screenshots you picked
+          (resized), your voice profile, what you saved about that match (except the name you gave
+          them), and your optional context text. Purpose: to produce the summary or the suggestions
+          you asked for. These go to our server (Supabase, EU region), which passes them to our AI
+          provider and returns the answer. Our server stores none of it and does not log the content
+          of requests or answers. Screenshots are deleted from the phone's temporary storage right
+          after the request.
+        </li>
+        <li>
+          <strong>Anonymous account:</strong> a random account id created by the app, used to
+          authenticate requests and to count them (per hour to prevent abuse, per day for the free
+          plan).
+        </li>
+        <li>
+          <strong>Device id for free limits:</strong> an id for your phone (on Android the Android
+          ID; on iOS a random id kept in the Keychain) is sent with requests so reinstalling doesn't
+          reset free limits. We store only a one-way keyed hash of it, in daily counters with no
+          link to your account, deleted after 2 days.
+        </li>
+        <li>
+          <strong>Subscriptions:</strong> if you buy Pro, Google Play or the App Store handles the
+          payment and RevenueCat (our subscription service) tells us whether Pro is active and until
+          when, linked to your anonymous account id. Nothing about your matches or chats is sent to
+          them.
+        </li>
+        <li>
+          <strong>Reports:</strong> if you report a suggestion, we receive and keep that
+          suggestion's text, the reason you chose, the tone and whether it was an opener or a reply,
+          with no account id, device id or anything else from your chat. Purpose: to review problems
+          and improve the AI instructions. Deleted after 90 days.
+        </li>
+        <li>
+          <strong>Technical logs:</strong> status codes, durations, error types, the plan and the AI
+          model used, with your anonymous account id. Never the content.
+        </li>
+      </ul>
+      <p>
+        We do not use your data for advertising, we do not track you across apps, and we do not sell
+        data.
+      </p>
+
+      <h2>4. Data about the people you talk to</h2>
+      <p>
+        Screenshots may contain information about your matches. We minimise it: when reading a
+        profile, the AI is instructed to leave out religion, health, sexual orientation, political
+        views, ethnicity, trade-union membership, surnames, workplaces, schools, exact places, phone
+        numbers, social handles and descriptions of someone's body. The chat itself is never stored,
+        only short topics (for example "her trip to Japan") on your phone. Please only add
+        screenshots of conversations you are part of.
+      </p>
+
+      <h2>5. Legal bases (GDPR)</h2>
+      <ul>
+        <li>
+          Providing the app and the suggestions you ask for: performance of our contract with you
+          (Art. 6(1)(b)).
+        </li>
+        <li>
+          Reports of AI suggestions: our legitimate interest in keeping the AI output safe and
+          meeting app store rules (Art. 6(1)(f)).
+        </li>
+        <li>
+          Rate limiting, free-plan limits and security: our legitimate interest in preventing abuse
+          (Art. 6(1)(f)).
+        </li>
+        <li>
+          Minimised information about your matches that passes through our server: our and your
+          legitimate interest in the service you requested, balanced by not storing it and filtering
+          sensitive data (Art. 6(1)(f)).
+        </li>
+        <li>
+          Your gender and who you're interested in (optional answers, used only to phrase
+          suggestions): your explicit consent (Art. 9(2)(a)), which you can withdraw by changing or
+          clearing them in Settings → My voice.
+        </li>
+        <li>Payment records: legal obligations (Art. 6(1)(c)).</li>
+      </ul>
+
+      <h2>6. Service providers</h2>
+      <ul>
+        <li><strong>Supabase</strong> (hosting, authentication, server functions), EU region.</li>
+        <li>
+          <strong>Anthropic</strong> (AI model, USA). Used through its commercial API, whose terms
+          don't allow your data to be used for training. Anthropic may keep requests for up to 30
+          days for safety and abuse monitoring, under its commercial terms.
+        </li>
+        <li><strong>RevenueCat</strong> (subscription status, USA).</li>
+        <li><strong>Google Play / Apple App Store</strong> (app distribution and payments).</li>
+      </ul>
+      <p>
+        Transfers outside the EEA rely on the EU–US Data Privacy Framework and/or Standard
+        Contractual Clauses.
+      </p>
+
+      <h2>7. How long we keep data</h2>
+      <ul>
+        <li>Request content (screenshots, profile, suggestions): not stored by us.</li>
+        <li>Hourly rate-limit and daily usage counters: short-term; deleted with your account.</li>
+        <li>Hashed device counters: 2 days.</li>
+        <li>Reported suggestions: 90 days.</li>
+        <li>Subscription status: while your account exists.</li>
+        <li>Technical logs: up to 7 days.</li>
+        <li>Everything on your phone: until you delete it, use Delete all data, or uninstall.</li>
+      </ul>
+
+      <h2>8. Your rights</h2>
+      <p>
+        You can access, correct and delete your data. Most of it is on your phone, where you can
+        edit or delete any match at any time, use <em>Settings → Delete all data</em>, or
+        <em>Settings → Delete account</em> to remove your anonymous account from our server too (<a
+          href="delete-account.html"
+          >how to delete your data</a
+        >). You can also object to processing, ask for restriction or portability, and withdraw
+        consent. Write to <a href="mailto:wingman@zelabsdev.com">wingman@zelabsdev.com</a>. You may
+        complain to your data protection authority (in Portugal: CNPD,
+        <a href="https://www.cnpd.pt">www.cnpd.pt</a>).
+      </p>
+
+      <h2>9. Adults only</h2>
+      <p>Wingman is only for people aged 18 and over. We don't knowingly process data of minors.</p>
+
+      <h2>10. Changes</h2>
+      <p>
+        If this policy changes, we'll update the date above and, for important changes, tell you in
+        the app.
+      </p>
+    </main>
+  </body>
+</html>
