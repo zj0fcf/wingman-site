@@ -56,14 +56,14 @@
         </li>
         <li>
           <strong>Anonymous account:</strong> a random account id created by the app, used to
-          authenticate requests and to count them (per hour to prevent abuse, per day for the free
+          authenticate requests and to count them (per hour to prevent abuse, per week for the free
           plan).
         </li>
         <li>
           <strong>Device id for free limits:</strong> an id for your phone (on Android the Android
           ID; on iOS a random id kept in the Keychain) is sent with requests so reinstalling doesn't
           reset free limits. We store only a one-way keyed hash of it, in daily counters with no
-          link to your account, deleted after 2 days.
+          link to your account, deleted after 8 days.
         </li>
         <li>
           <strong>Subscriptions:</strong> if you buy Pro, Google Play or the App Store handles the
@@ -144,7 +144,7 @@
       <ul>
         <li>Request content (screenshots, profile, suggestions): not stored by us.</li>
         <li>Hourly rate-limit and daily usage counters: short-term; deleted with your account.</li>
-        <li>Hashed device counters: 2 days.</li>
+        <li>Hashed device counters: 8 days.</li>
         <li>Reported suggestions: 90 days.</li>
         <li>Subscription status: while your account exists.</li>
         <li>Technical logs: up to 7 days.</li>
