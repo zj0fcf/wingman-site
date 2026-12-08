@@ -15,7 +15,7 @@
         ><a href="delete-account.html">Delete your data</a>
       </nav>
       <h1>Privacy policy</h1>
-      <p class="muted">Last updated: 1 December 2026</p>
+      <p class="muted">Last updated: 3 December 2026</p>
 
       <div class="card">
         <p>
@@ -73,13 +73,19 @@
         </li>
         <li>
           <strong>Reports:</strong> if you report a suggestion, we receive and keep that
-          suggestion's text, the reason you chose, the tone and whether it was an opener or a reply,
-          with no account id, device id or anything else from your chat. Purpose: to review problems
-          and improve the AI instructions. Deleted after 90 days.
+          suggestion's text, its angle (the short label shown above it), the reason you chose, the
+          tone and whether it was an opener or a reply. Phone numbers, email addresses, links and
+          handles are removed from the text first. A report is not stored with your account id or
+          device id, and only the day it was made is kept, not the exact time. Nothing else from
+          your chat is sent. Purpose: to review problems and improve the AI instructions. Deleted
+          after 90 days.
         </li>
         <li>
           <strong>Technical logs:</strong> status codes, durations, error types, the plan and the AI
-          model used, with your anonymous account id. Never the content.
+          model used, with your anonymous account id (the log line for a report has no account id).
+          Never the content. In addition, our hosting provider (Supabase) keeps short-lived
+          technical request logs of every call to our server, which include your IP address and the
+          time of the request.
         </li>
       </ul>
       <p>
@@ -129,8 +135,11 @@
         <li><strong>Supabase</strong> (hosting, authentication, server functions), EU region.</li>
         <li>
           <strong>Anthropic</strong> (AI model, USA). Used through its commercial API, whose terms
-          don't allow your data to be used for training. Anthropic may keep requests for up to 30
-          days for safety and abuse monitoring, under its commercial terms.
+          don't allow your data to be used for training. Anthropic deletes API inputs and outputs
+          within 30 days, except content flagged by its automated systems as violating its Usage
+          Policy, which it may keep for up to 2 years (source:
+          <a href="https://privacy.claude.com/en/articles/7996866">privacy.claude.com</a>, updated
+          July 1, 2026).
         </li>
         <li><strong>RevenueCat</strong> (subscription status, USA).</li>
         <li><strong>Google Play / Apple App Store</strong> (app distribution and payments).</li>
