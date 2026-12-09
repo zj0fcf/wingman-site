@@ -30,8 +30,8 @@
       <h2>What is deleted, and what isn't</h2>
       <ul>
         <li>
-          Deleted: your anonymous account id, your request and usage counters, and the record of
-          whether Pro is active.
+          Deleted: your anonymous account id, your request and usage counters, the record of whether
+          Pro is active, and the record that your account had its free full mood read.
         </li>
         <li>
           Not linked to you, so not deleted with the account: reported suggestions (their text,
@@ -41,6 +41,11 @@
         <li>
           Kept for up to 8 days: daily counters keyed by a one-way hash of the phone's id (no link
           to your account), used for free-plan limits. They are deleted automatically.
+        </li>
+        <li>
+          Kept for up to 12 months: a mark keyed by the same one-way hash of the phone's id (not
+          stored with your account id) showing that this phone has had its one free full mood read,
+          so reinstalling doesn't give another. It is deleted automatically.
         </li>
         <li>
           Not cancelled: a Pro subscription is billed by Google Play / the App Store. Cancel it

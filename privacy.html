@@ -15,7 +15,7 @@
         ><a href="delete-account.html">Delete your data</a>
       </nav>
       <h1>Privacy policy</h1>
-      <p class="muted">Last updated: 3 December 2026</p>
+      <p class="muted">Last updated: 8 December 2026</p>
 
       <div class="card">
         <p>
@@ -64,6 +64,15 @@
           ID; on iOS a random id kept in the Keychain) is sent with requests so reinstalling doesn't
           reset free limits. We store only a one-way keyed hash of it, in daily counters with no
           link to your account, deleted after 8 days.
+        </li>
+        <li>
+          <strong>One free full mood read:</strong> each phone and each account gets one free full
+          mood read. To keep it to one, we store two marks, each with only the day it was used: one
+          made from the same one-way hash of your phone's id, kept for 12 months (also after you
+          delete your account), and one with your anonymous account id, deleted with your account or
+          after 12 months. They are kept in separate tables and we don't combine them, but because
+          they are written at the same moment, someone with access to our database could match them.
+          Nothing from the read itself is stored.
         </li>
         <li>
           <strong>Subscriptions:</strong> if you buy Pro, Google Play or the App Store handles the
@@ -154,6 +163,10 @@
         <li>Request content (screenshots, profile, suggestions): not stored by us.</li>
         <li>Hourly rate-limit and daily usage counters: short-term; deleted with your account.</li>
         <li>Hashed device counters: 8 days.</li>
+        <li>
+          Free full mood read marks: 12 months (the account mark goes earlier if you delete your
+          account).
+        </li>
         <li>Reported suggestions: 90 days.</li>
         <li>Subscription status: while your account exists.</li>
         <li>Technical logs: up to 7 days.</li>
