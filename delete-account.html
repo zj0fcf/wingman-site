@@ -1,64 +1,37 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Delete your data · Wingman</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <main>
-      <nav><a href="index.html">Wingman</a><a href="privacy.html">Privacy policy</a></nav>
-      <h1>Delete your Wingman data</h1>
-      <p>
-        Wingman has no sign-up: the app creates an anonymous account (no email, name or phone
-        number). Almost everything lives only on your phone.
-      </p>
-      <h2>In the app</h2>
-      <ol>
-        <li>Open Wingman → <strong>Settings</strong>.</li>
-        <li>
-          <strong>Delete all data</strong> wipes your matches, notes, past suggestions and voice
-          profile from the phone.
-        </li>
-        <li>
-          <strong>Delete account</strong> also deletes your anonymous account and its usage counters
-          from our server, immediately.
-        </li>
-      </ol>
-      <p>Uninstalling the app deletes everything stored on the phone too.</p>
-      <h2>What is deleted, and what isn't</h2>
-      <ul>
-        <li>
-          Deleted: your anonymous account id, your request and usage counters, the record of whether
-          Pro is active, and the record that your account had its free full mood read.
-        </li>
-        <li>
-          Not linked to you, so not deleted with the account: reported suggestions (their text,
-          angle, reason, tone and type of message, kept 90 days, with only the day they were made).
-          They are not stored with your account id.
-        </li>
-        <li>
-          Kept for up to 8 days: daily counters keyed by a one-way hash of the phone's id (no link
-          to your account), used for free-plan limits. They are deleted automatically.
-        </li>
-        <li>
-          Kept for up to 12 months: a mark keyed by the same one-way hash of the phone's id (not
-          stored with your account id) showing that this phone has had its one free full mood read,
-          so reinstalling doesn't give another. It is deleted automatically.
-        </li>
-        <li>
-          Not cancelled: a Pro subscription is billed by Google Play / the App Store. Cancel it
-          there (Google Play → Payments &amp; subscriptions). Store and tax records of payments are
-          kept by the store and RevenueCat as the law requires.
-        </li>
-      </ul>
-      <h2>Can't open the app?</h2>
-      <p>
-        Email <a href="mailto:wingman@zelabsdev.com">wingman@zelabsdev.com</a>. Because the account
-        is anonymous we may not be able to identify it; uninstalling removes all on-phone data, and
-        server-side counters with no link to you expire on their own.
-      </p>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Wingman data</title>
+<link rel="stylesheet" href="legal.css">
+<style>
+:root { --accent: #ff6b5b; }
+</style>
+</head>
+<body>
+<main>
+<nav><a class="home" href="index.html">Wingman</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="delete-account.html" aria-current="page">Delete your Wingman data</a><a href="child-safety.html">Child safety standards</a></nav>
+<h1>Delete your Wingman data</h1>
+
+<p>Wingman has no sign-up: the app creates an anonymous account (no email, name or phone number). Almost everything lives only on your phone.</p>
+<h2>In the app</h2>
+<ol>
+<li>Open Wingman → <strong>Settings</strong>.</li>
+<li><strong>Delete all data</strong> wipes your matches, notes, past suggestions and voice profile from the phone.</li>
+<li><strong>Delete account</strong> also deletes your anonymous account and its usage counters from our server, immediately.</li>
+</ol>
+<p>Uninstalling the app deletes everything stored on the phone too.</p>
+<h2>What is deleted, and what isn't</h2>
+<ul>
+<li>Deleted: your anonymous account id, your request and usage counters, the record of whether Pro is active, and the record that your account had its free full mood read.</li>
+<li>Not linked to you, so not deleted with the account: reported suggestions (their text, angle, reason, tone and type of message, kept 90 days, with only the day they were made). They are not stored with your account id.</li>
+<li>Kept for up to 8 days: daily counters keyed by a one-way hash of the phone's id (no link to your account), used for free-plan limits. They are deleted automatically.</li>
+<li>Kept for up to 12 months: a mark keyed by the same one-way hash of the phone's id (not stored with your account id) showing that this phone has had its one free full mood read, so reinstalling doesn't give another. It is deleted automatically.</li>
+<li>Not cancelled: a Pro subscription is billed by Google Play / the App Store. Cancel it there (Google Play → Payments &amp; subscriptions). Store and tax records of payments are kept by the store and RevenueCat as the law requires.</li>
+</ul>
+<h2>Can't open the app?</h2>
+<p>Email <a href="mailto:wingman@zelabsdev.com">wingman@zelabsdev.com</a>. Because the account is anonymous we may not be able to identify it; uninstalling removes all on-phone data, and server-side counters with no link to you expire on their own.</p>
+</main>
+</body>
 </html>
